@@ -9,11 +9,11 @@
 [Seperation-of-Concernts design principle in Redux and Redux-Saga](https://medium.com/@ywongcode/separation-of-concerns-soc-design-principle-in-redux-using-redux-saga-210516b51160)  
 Blog post on applying Separation of Concerns design principle in Redux using Redux-Saga.
 
-[New two-repo approach for React Native development(part 2)](https://itnext.io/a-new-react-native-development-approach-part-2-the-how-e3eecfc0a45e?source=friends_link&sk=7be9bc421e72aeafb88df6bd83fff3c4)  
-Part 2 - “The How” we use a hands-on example to give the readers a feel of what’s needed to implement this architecture.
-
 [New two-repo approach for React Native development(part 1)](https://itnext.io/a-new-approach-to-react-native-development-and-team-composition-d6e3e3eb5184?source=friends_link&sk=779b212199cb77c47f8f70adaa6e9d5c)  
 Part 1- “The Why”. A method to enable JavaScript development without building the native binaries or native development without complex JavaScript business logic.
+
+[New two-repo approach for React Native development(part 2)](https://itnext.io/a-new-react-native-development-approach-part-2-the-how-e3eecfc0a45e?source=friends_link&sk=7be9bc421e72aeafb88df6bd83fff3c4)  
+Part 2 - “The How” we use a hands-on example to give the readers a feel of what’s needed to implement this architecture.
 
 ## React Native
 
