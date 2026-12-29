@@ -1,6 +1,6 @@
 # Articles and OSS stuff
 
-## Personal project
+## Mobile apps
 
 [BusDue - mobile app for live London bus arrival time](https://www.busdue.com)
 
